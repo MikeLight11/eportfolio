@@ -327,6 +327,18 @@ nav a.active {
   margin-bottom: var(--space-sm);
 }
 
+.card-tag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.card-tag-row .card-tag {
+  margin-bottom: 0;
+}
+
 .card-thumb {
   aspect-ratio: 16 / 9;
   background: var(--color-bg-alt);
