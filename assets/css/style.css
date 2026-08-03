@@ -110,6 +110,7 @@ p {
 
 main {
   padding-bottom: var(--space-xl);
+  padding-top: var(--header-height, 65px);
 }
 
 section {
@@ -119,6 +120,11 @@ section {
 /* ---------- Header / Nav ---------- */
 
 header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
   border-bottom: 1px solid var(--color-border);
   background: var(--color-bg);
 }
@@ -416,10 +422,8 @@ nav a.active {
 
 /* ---------- Contact ---------- */
 
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-lg);
+.contact-section {
+  max-width: none;
 }
 
 .contact-list {
@@ -446,40 +450,27 @@ nav a.active {
   font-weight: 600;
 }
 
-.form-field {
-  margin-bottom: var(--space-sm);
-}
-
-.form-field label {
-  display: block;
-  font-size: 0.85rem;
+.contact-list a.contact-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-weight: 600;
-  margin-bottom: 0.35rem;
-  color: var(--color-text-soft);
+  color: var(--color-accent);
+  background: rgba(31, 77, 63, 0.08);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
 }
 
-.form-field input,
-.form-field textarea {
-  width: 100%;
-  padding: 0.7rem 0.85rem;
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
-  font-family: var(--font-sans);
-  font-size: 0.95rem;
-  background: var(--color-bg);
-  color: var(--color-text);
+.contact-list a.contact-cta:hover {
+  background: var(--color-accent);
+  color: #fff;
+  text-decoration: none;
 }
 
-.form-field input:focus,
-.form-field textarea:focus {
-  outline: none;
-  border-color: var(--color-accent);
-}
-
-.form-note {
-  font-size: 0.82rem;
-  color: var(--color-text-soft);
-  margin-top: 0.5rem;
+@media (prefers-color-scheme: dark) {
+  .contact-list a.contact-cta {
+    background: rgba(77, 156, 129, 0.14);
+  }
 }
 
 /* ---------- Page header (non-home pages) ---------- */
@@ -535,8 +526,8 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .contact-grid {
-    grid-template-columns: 1fr;
+  .contact-section {
+    max-width: none;
   }
 
   .timeline-item {
@@ -567,10 +558,6 @@ footer {
     align-items: flex-start;
     padding: 1rem 1.5rem 1.5rem;
     gap: 1rem;
-  }
-
-  header {
-    position: relative;
   }
 }
 
