@@ -450,7 +450,7 @@ nav a.active {
   font-weight: 600;
 }
 
-.contact-list a.contact-cta {
+a.contact-cta {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -461,14 +461,14 @@ nav a.active {
   border-radius: 20px;
 }
 
-.contact-list a.contact-cta:hover {
+a.contact-cta:hover {
   background: var(--color-accent);
   color: #fff;
   text-decoration: none;
 }
 
 @media (prefers-color-scheme: dark) {
-  .contact-list a.contact-cta {
+  a.contact-cta {
     background: rgba(77, 156, 129, 0.14);
   }
 }
