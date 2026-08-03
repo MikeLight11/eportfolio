@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Michael Lighton</title>
+<meta name="description" content="Engineering and software projects by Michael Lighton, Electrical and Computer Engineering student at UCT.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Michael Lighton</a>
+    <button class="nav-toggle" aria-label="Toggle navigation"><span></span></button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">Personal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-outline btn-sm" href="assets/cv/Michael-Lighton-CV.pdf" download>View CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="page-header">
+      <div class="section-label">Projects</div>
+      <h1>Things I've built</h1>
+      <p>
+        Coursework projects spanning PCB design, embedded control, and autonomous systems,
+        shown in the order I completed them.
+      </p>
+    </div>
+
+    <section>
+      <div class="card-grid">
+
+        <div class="card">
+          <div class="card-thumb card-thumb-pair">
+            <img src="assets/images/projects/microlight-1.jpg" alt="Microlight autonomous ocean buoy">
+            <img src="assets/images/projects/microlight-2.jpg" alt="Microlight ocean buoy deployment">
+          </div>
+          <span class="card-tag">Group Project</span>
+          <h3>Microlight: Autonomous Ocean Buoy</h3>
+          <p>
+            An autonomous ocean buoy that detects microscopic marine life without any human
+            input. It sits in low-power deep sleep to conserve battery, then wakes on a
+            scheduled interval, shines a blue light into an internal water tunnel to make
+            microbes fluoresce, captures an image with an onboard camera to measure their
+            activity, and logs water temperature.
+          </p>
+          <p>
+            My part was the data management and transmission system, the buoy's "brain."
+            I built the logging pipeline that stores sensor readings to an SD card and
+            automatically uploads the data to a website over a 2G cellular connection, so a
+            researcher on shore can view near real-time ocean data from a webpage.
+          </p>
+          <div class="card-stack">Stack: Embedded C, SD card logging, 2G/GSM data transmission, sensor integration</div>
+        </div>
+
+        <div class="card">
+          <div class="card-thumb">
+            <img src="assets/images/projects/micromouse-maze.jpg" alt="Micromouse maze navigation">
+          </div>
+          <span class="card-tag">Solo project</span>
+          <h3>Micromouse: Maze-Solving Robot</h3>
+          <p>
+            Programmed a supplied micromouse robot to fully explore a maze, return to the
+            start, and then run the fastest possible path to the centre. Navigation relied on
+            front, left, and right time-of-flight (TOF) sensors, with motor feedback from
+            LED/white-strip encoders rather than shaft encoders.
+          </p>
+          <p>
+            The mouse successfully completed the full explore-return-speedrun task despite an
+            inaccurate IMU caused by a software bug in the department-supplied firmware (fixed
+            later in the year, outside our team's scope), so the maze-solving logic had to be
+            robust enough to work around it.
+          </p>
+          <div class="card-stack">Stack: MATLAB Simulink, TOF sensors, embedded control</div>
+        </div>
+
+        <div class="card">
+          <div class="card-thumb">
+            <img src="assets/images/projects/pcb-board.jpg" alt="Micromouse power board PCB">
+          </div>
+          <span class="card-tag">Group Project</span>
+          <h3>Micromouse Power Board: PCB Design</h3>
+          <p>
+            Designed a power board PCB for a micromouse robot against a fixed requirements
+            list: dual-speed battery charge management (switched by a GPIO input pin), motor
+            drivers, 5V/3V regulated outputs, 3A load switches, and USB-C charging.
+          </p>
+          <p>
+            The board was fabricated and assembled, and all of my sections, including the
+            charge management and power output circuitry, worked correctly on the first
+            physical build.
+          </p>
+          <div class="card-stack">Stack: PCB design, power electronics, USB-C charging, load switching</div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>&copy; 2026 Michael Lighton</span>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/michael-lighton-7a15242aa/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
